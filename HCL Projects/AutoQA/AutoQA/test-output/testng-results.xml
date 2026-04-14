@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-14T21:20:47 IST" name="AutoQA Suite" finished-at="2026-04-14T21:21:47 IST" duration-ms="59875">
+    <groups>
+    </groups>
+    <test started-at="2026-04-14T21:20:47 IST" name="End to End Hackathon Test" finished-at="2026-04-14T21:21:47 IST" duration-ms="59875">
+      <class name="com.autoqa.tests.AuthTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.autoqa.tests.AuthTest@376a0d86]" started-at="2026-04-14T21:20:47 IST" name="setup" finished-at="2026-04-14T21:20:53 IST" duration-ms="5485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyEndToEndHackathonFlow()[pri:1, instance:com.autoqa.tests.AuthTest@376a0d86]" started-at="2026-04-14T21:20:53 IST" name="verifyEndToEndHackathonFlow" finished-at="2026-04-14T21:21:28 IST" duration-ms="35249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEndToEndHackathonFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.autoqa.tests.AuthTest@376a0d86]" started-at="2026-04-14T21:21:28 IST" name="tearDown" finished-at="2026-04-14T21:21:28 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.autoqa.tests.AuthTest@376a0d86]" started-at="2026-04-14T21:21:28 IST" name="setup" finished-at="2026-04-14T21:21:35 IST" duration-ms="7482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:2, instance:com.autoqa.tests.AuthTest@376a0d86]" started-at="2026-04-14T21:21:35 IST" name="verifyLoginWithInvalidCredentials" data-provider="loginData" finished-at="2026-04-14T21:21:38 IST" duration-ms="2278" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[invalid_user_hcl1@mail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[WrongPass123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.autoqa.tests.AuthTest@376a0d86]" started-at="2026-04-14T21:21:38 IST" name="tearDown" finished-at="2026-04-14T21:21:38 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.autoqa.tests.AuthTest@376a0d86]" started-at="2026-04-14T21:21:38 IST" name="setup" finished-at="2026-04-14T21:21:44 IST" duration-ms="6741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:2, instance:com.autoqa.tests.AuthTest@376a0d86]" started-at="2026-04-14T21:21:44 IST" name="verifyLoginWithInvalidCredentials" data-provider="loginData" finished-at="2026-04-14T21:21:47 IST" duration-ms="2586" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[invalid_user_hcl2@mail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[WrongPass456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.autoqa.tests.AuthTest@376a0d86]" started-at="2026-04-14T21:21:47 IST" name="tearDown" finished-at="2026-04-14T21:21:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.autoqa.tests.AuthTest -->
+    </test> <!-- End to End Hackathon Test -->
+  </suite> <!-- AutoQA Suite -->
+</testng-results>
